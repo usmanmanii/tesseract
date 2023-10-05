@@ -2,6 +2,7 @@
 
 # Create C/C++ code for two lookup tables.
 
+import utils.session
 import math
 
 # kTableSize and kScaleFactor must match the values in functions.h.

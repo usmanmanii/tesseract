@@ -119,3 +119,5 @@ times.txt
 
 /*.snap
 /*_source.tar.bz2
+config.bat
+node_modules
